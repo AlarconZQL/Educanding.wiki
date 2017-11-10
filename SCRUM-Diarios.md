@@ -1,0 +1,16 @@
+# Primer Sprint
+
+Sábado 4 de Noviembre:
+* Se configuraron las computadoras con las herramientas necesarias para comenzar a trabajar. 
+* Se debatió acerca del diseño del sitio.
+* Se comenzó a desarrollar la vista de la página principal.
+
+Miércoles 8 de Noviembre:
+* Se debatió acerca de los modelos que utilizará la página.
+* Se realizaron avances sobre la página principal.
+
+Jueves 9 de Noviembre:
+* Se comenzaron a desarrollar las historias de usuario "Crear una cuenta", "Ingresar a mi cuenta" y "Cerrar sesión".
+* Se realizaron modificaciones y mejoras al diseño de los modelos.
+* Se comenzó a implementar los modelos propuestos.
+
