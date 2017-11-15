@@ -16,6 +16,8 @@ Jueves 9 de Noviembre:
 
 Viernes 10 de Noviembre:
 * Se termino con la realizacion de los modelos
+* Se finalizaron las historias: Crear un cuenta, Ingresar a mi cuenta y Cerrar sesión.
 
 Martes 14 de Noviembre:
+* Se terminaron las historias: Crear un etiqueta, Ver Listado de Preguntas, Crear un comentario a una pregunta, Calificar pregunta, Calificar respuesta, Crear una pregunta, Ver pregunta y Crear una respuesta. 
   
