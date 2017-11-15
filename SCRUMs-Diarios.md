@@ -14,3 +14,8 @@ Jueves 9 de Noviembre:
 * Se realizaron modificaciones y mejoras al diseño de los modelos.
 * Se comenzó a implementar los modelos propuestos.
 
+Viernes 10 de Noviembre:
+* Se termino con la realizacion de los modelos
+
+Martes 14 de Noviembre:
+  
