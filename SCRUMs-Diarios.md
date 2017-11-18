@@ -21,3 +21,7 @@ Viernes 10 de Noviembre:
 Martes 14 de Noviembre:
 * Se terminaron las historias: Crear un etiqueta, Ver Listado de Preguntas, Crear un comentario a una pregunta, Calificar pregunta, Calificar respuesta, Crear una pregunta, Ver pregunta y Crear una respuesta. 
   
+# Segundo Sprint
+
+Sábado 18 de Noviembre:
+* Se corrigió y terminó las historias rechazadas por el cliente: Crear una Pregunta, Ver Pregunta, Crear una Respuesta.Se termino con la historia del Sprint anterior Calificar un Comentario. Se modificaron detalles a gusto del cliente(ejemplo, refrescos de pagina y direccionamientos).
