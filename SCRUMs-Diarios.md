@@ -24,4 +24,7 @@ Martes 14 de Noviembre:
 # Segundo Sprint
 
 Sábado 18 de Noviembre:
-* Se corrigió y terminó las historias rechazadas por el cliente: Crear una Pregunta, Ver Pregunta, Crear una Respuesta.Se termino con la historia del Sprint anterior Calificar un Comentario. Se modificaron detalles a gusto del cliente(ejemplo, refrescos de pagina y direccionamientos).
+* Se modificaron detalles a gusto del cliente (ejemplo, refrescos de pagina y direccionamientos).
+* Se corrigió y terminó las historias rechazadas por el cliente: Crear una Pregunta, Ver Pregunta, Crear una Respuesta.
+* Se termino con la historia del Sprint anterior Calificar un Comentario.
+
