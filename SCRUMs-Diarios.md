@@ -28,3 +28,10 @@ Sábado 18 de Noviembre:
 * Se corrigió y terminó las historias rechazadas por el cliente: Crear una Pregunta, Ver Pregunta, Crear una Respuesta.
 * Se termino con la historia del Sprint anterior Calificar un Comentario.
 
+Martes 21 de Noviembre:
+* Se procedió a hacer el Planning Poker, determinando así las historias de usuario del segundo Sprint.
+
+Sabado 25 de Noviembre:
+* Se terminaron las historias de Ver Perfil,Modificar mi Perfil,Visitar Perfil de Usuario e Historia de Preguntas, Eliminar Etiqueta, Crear un Comentario a una Respuesta y Elegir mejor Respuesta.
+* Se elimino de la base de datos, la facultad Ninguna.
+
