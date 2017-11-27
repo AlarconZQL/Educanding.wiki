@@ -31,7 +31,7 @@ Sábado 18 de Noviembre:
 Martes 21 de Noviembre:
 * Se procedió a hacer el Planning Poker, determinando así las historias de usuario del segundo Sprint.
 
-Sabado 25 de Noviembre:
-* Se terminaron las historias de Ver Perfil,Modificar mi Perfil,Visitar Perfil de Usuario e Historia de Preguntas, Eliminar Etiqueta, Crear un Comentario a una Respuesta y Elegir mejor Respuesta.
+Sábado 25 de Noviembre:
+* Se terminaron las historias de Modificar mi Perfil,Visitar Perfil de Usuario e Historia de Preguntas, Eliminar Etiqueta, Crear un Comentario a una Respuesta y Elegir mejor Respuesta.
 * Se elimino de la base de datos, la facultad Ninguna.
 
