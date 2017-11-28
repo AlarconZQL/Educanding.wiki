@@ -35,3 +35,5 @@ Sábado 25 de Noviembre:
 * Se terminaron las historias de Modificar mi Perfil,Visitar Perfil de Usuario e Historia de Preguntas, Eliminar Etiqueta, Crear un Comentario a una Respuesta y Elegir mejor Respuesta.
 * Se elimino de la base de datos, la facultad Ninguna.
 
+Domingo 26 de Noviembre:
+* Se termino la historia de usuario Administrar permisos
