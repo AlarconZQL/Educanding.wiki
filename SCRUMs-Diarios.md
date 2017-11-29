@@ -36,4 +36,10 @@ Sábado 25 de Noviembre:
 * Se elimino de la base de datos, la facultad Ninguna.
 
 Domingo 26 de Noviembre:
-* Se termino la historia de usuario Administrar permisos
+* Se terminó la historia de usuario Administrar permisos
+
+Martes 28 de Noviembre:
+* Se terminó la historia Modificar Pregunta
+
+Miércoles 29 de Noviembre:
+* Se terminaron las historias Buscar Contenido, Filtrar Contenido y Combinar Criterios de Búsqueda y Filtros
