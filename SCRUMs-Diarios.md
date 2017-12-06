@@ -36,10 +36,22 @@ Sábado 25 de Noviembre:
 * Se elimino de la base de datos, la facultad Ninguna.
 
 Domingo 26 de Noviembre:
-* Se terminó la historia de usuario Administrar permisos
+c
 
 Martes 28 de Noviembre:
 * Se terminó la historia Modificar Pregunta
 
 Miércoles 29 de Noviembre:
 * Se terminaron las historias Buscar Contenido, Filtrar Contenido y Combinar Criterios de Búsqueda y Filtros
+
+
+# Tercer Sprint
+
+Martes 5 de Diciembre
+* Se trabajó con las historias rechazadas Buscar Contenido, Elegir Mejor Respuesta y Administrar Permisos dando por terminadas las historias Elegir Mejor Respuesta y Administrar Permisos
+* Se trabajó también con las modificaciones visuales solicitadas por el cliente
+* Hecho esto, se está en condiciones de realizar un planning poker para las historias requeridas en el tercer sprint
+ 
+
+
+
