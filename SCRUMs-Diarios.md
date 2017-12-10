@@ -52,6 +52,12 @@ Martes 5 de Diciembre
 * Se trabajó también con las modificaciones visuales solicitadas por el cliente
 * Hecho esto, se está en condiciones de realizar un planning poker para las historias requeridas en el tercer sprint
  
+Sabado 9 de Diciembre
+* Se comenzo el día de trabajo terminando la historia pendiente buscar contenido
+* Luego se procedió a hacer un planning poker de las historias requeridas para el tercer sprint
+* Posteriormente, se comenzó a trabajar en las nuevas historias finalizando las historias ver mi perfil y ver listado de facultdades por mas preguntas
+
+ 
 
 
 
