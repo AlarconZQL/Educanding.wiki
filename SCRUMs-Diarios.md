@@ -57,7 +57,11 @@ Sabado 9 de Diciembre
 * Luego se procedió a hacer un planning poker de las historias requeridas para el tercer sprint
 * Posteriormente, se comenzó a trabajar en las nuevas historias finalizando las historias ver mi perfil y ver listado de facultdades por mas preguntas
 
- 
+
+Martes 12 de Diciembre
+* Se finalizaron las historias pendientes para el tercer sprint
+* Luego se trabajo con Heroku, logrando hostear la página con éxito
+
 
 
 
